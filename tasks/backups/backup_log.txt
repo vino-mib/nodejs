@@ -1,0 +1,11 @@
+2025-10-06T06:35:41.851Z: FAILED: Backup creation failed - Command failed: tar -czf "C:\Users\vincha\nodejs\tasks\backups\backup-2025-10-06T06-35-38.935Z.tar.gz" -C "C:\Users\vincha\nodejs\module1" .
+tar (child): Cannot connect to C: resolve failed
+tar: Child returned status 128
+tar: Error is not recoverable: exiting now
+
+2025-10-06T06:37:13.888Z: FAILED: Backup creation failed - Command failed: wsl tar -czf "/mnt/c/Users/vincha/nodejs/tasks/backups/backup-2025-10-06T06-37-09.377Z.tar.gz" -C "/mnt/c/Users/vincha/nodejs/module1" .
+
+2025-10-06T06:38:23.682Z: SUCCESS: Backup created at C:\Users\vincha\nodejs\tasks\backups\backup-2025-10-06T06-38-23.466Z.tar.gz, SIZE: 5690 bytes, HASH: c0e873a9f54ced939bfca14311f7533386b2651e1ee05a0b057d092d7cc1e58d
+2025-10-06T06:38:37.774Z: SKIPPED: No changes detected since last backup, HASH: c0e873a9f54ced939bfca14311f7533386b2651e1ee05a0b057d092d7cc1e58d
+2025-10-06T06:44:17.676Z: SUCCESS: Backup created at C:\Users\vincha\nodejs\tasks\backups\backup-2025-10-06T06-44-17.271Z.tar.gz, SIZE: 5711 bytes, HASH: 9018ee27a5a248cc116e27889dae007bf6a2682aa00f722f0f65a8027dbbec79
+2025-10-06T06:44:51.856Z: SKIPPED: No changes detected since last backup, HASH: 9018ee27a5a248cc116e27889dae007bf6a2682aa00f722f0f65a8027dbbec79

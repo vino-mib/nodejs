@@ -1,0 +1,26 @@
+{
+  "name": "backup-log-api",
+  "version": "1.0.0",
+  "description": "Express API to stream backup log files as JSON chunks",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "nodemon api.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "streaming",
+    "logs",
+    "api",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,17 @@
+nohup: ignoring input
+Backup Log Streaming API running on port 3000
+Log file path: C:\Users\vincha\nodejs\tasks\backups\backup_log.txt
+Endpoints:
+  GET /api/logs/stream - Stream logs as JSON chunks
+  GET /api/logs/info   - Get log file information
+  GET /health          - Health check
+Streaming log file: C:\Users\vincha\nodejs\tasks\backups\backup_log.txt
+Client disconnected from log stream
+Streaming log file: C:\Users\vincha\nodejs\tasks\backups\backup_log.txt
+Client disconnected from log stream
+Streaming log file: C:\Users\vincha\nodejs\tasks\backups\backup_log.txt
+Client disconnected from log stream
+Streaming log file: C:\Users\vincha\nodejs\tasks\backups\backup_log.txt
+Client disconnected from log stream
+Streaming log file: C:\Users\vincha\nodejs\tasks\backups\backup_log.txt
+Client disconnected from log stream

@@ -1,0 +1,41 @@
+nohup: ignoring input
+2025-07-27T12:21:57.131Z - INFO - [logger.js:77] - Setting up Swagger documentation
+2025-07-27T12:21:57.145Z - INFO - [logger.js:77] - Swagger documentation setup completed
+2025-07-27T12:21:57.146Z - INFO - [logger.js:77] - 📚 Swagger UI available at: /api-docs
+2025-07-27T12:21:57.146Z - INFO - [logger.js:77] - 📋 Swagger JSON available at: /swagger.json
+2025-07-27T12:21:57.159Z - INFO - [logger.js:77] - 🚀 Countries API server is running on port 3000
+2025-07-27T12:21:57.163Z - INFO - [logger.js:77] - 📚 API Documentation available at: http://localhost:3000/api-docs
+2025-07-27T12:21:57.163Z - INFO - [logger.js:77] - 🏥 Health check available at: http://localhost:3000/health
+2025-07-27T12:21:57.164Z - INFO - [logger.js:77] - 🌍 Countries API available at: http://localhost:3000/api/v1/countries
+2025-07-27T12:21:57.208Z - INFO - [logger.js:77] - 📊 Environment: development
+2025-07-27T12:22:28.578Z - INFO - [logger.js:77] - Root endpoint accessed
+2025-07-27T12:22:28.604Z - INFO - [logger.js:77] - ::ffff:127.0.0.1 - - [27/Jul/2025:12:22:28 +0000] "GET / HTTP/1.1" 200 195 "-" "curl/8.8.0"
+2025-07-27T12:22:39.039Z - INFO - [logger.js:77] - Health check endpoint accessed
+2025-07-27T12:22:40.660Z - INFO - [logger.js:77] - Health check completed with status: healthy
+2025-07-27T12:22:40.662Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:22:40 +0000] "GET /health HTTP/1.1" 200 231 "-" "curl/8.8.0"
+2025-07-27T12:22:47.958Z - INFO - [logger.js:77] - Fetching all countries from REST Countries API
+2025-07-27T12:22:49.494Z - INFO - [logger.js:77] - Successfully fetched 250 countries
+2025-07-27T12:22:49.498Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:22:49 +0000] "GET /api/v1/countries HTTP/1.1" 200 158628 "-" "curl/8.8.0"
+2025-07-27T12:22:58.723Z - WARN - [logger.js:68] - 404 - Route not found: GET /api/v1/countries/search/germany
+2025-07-27T12:22:58.725Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:22:58 +0000] "GET /api/v1/countries/search/germany HTTP/1.1" 404 206 "-" "curl/8.8.0"
+2025-07-27T12:23:08.014Z - INFO - [logger.js:77] - Searching for countries with name: germany
+2025-07-27T12:23:08.752Z - INFO - [logger.js:77] - Found 1 countries matching: germany
+2025-07-27T12:23:08.754Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:23:08 +0000] "GET /api/v1/countries/name/germany HTTP/1.1" 200 602 "-" "curl/8.8.0"
+2025-07-27T12:23:18.132Z - INFO - [logger.js:77] - Fetching countries in region: europe
+2025-07-27T12:23:19.153Z - INFO - [logger.js:77] - Found 53 countries in region: europe
+2025-07-27T12:23:19.155Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:23:19 +0000] "GET /api/v1/countries/region/europe HTTP/1.1" 200 30297 "-" "curl/8.8.0"
+2025-07-27T12:23:31.945Z - INFO - [logger.js:77] - Fetching available regions
+2025-07-27T12:23:32.724Z - INFO - [logger.js:77] - Found 6 unique regions
+2025-07-27T12:23:32.725Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:23:32 +0000] "GET /api/v1/countries/regions HTTP/1.1" 200 132 "-" "curl/8.8.0"
+2025-07-27T12:23:42.864Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:23:42 +0000] "GET /api-docs?id=36080739-52cd-4e1f-9f32-cb012519edf6&vscodeBrowserReqId=1753619022848 HTTP/1.1" 301 235 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.102.2 Chrome/134.0.6998.205 Electron/35.6.0 Safari/537.36"
+2025-07-27T12:23:42.891Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:23:42 +0000] "GET /api-docs/?id=36080739-52cd-4e1f-9f32-cb012519edf6&vscodeBrowserReqId=1753619022848 HTTP/1.1" 200 3196 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.102.2 Chrome/134.0.6998.205 Electron/35.6.0 Safari/537.36"
+2025-07-27T12:25:01.167Z - INFO - [logger.js:77] - Root endpoint accessed
+2025-07-27T12:25:01.169Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:25:01 +0000] "GET / HTTP/1.1" 200 195 "-" "curl/8.8.0"
+2025-07-27T12:26:20.090Z - WARN - [logger.js:68] - 404 - Route not found: GET /doc
+2025-07-27T12:26:20.093Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:26:20 +0000] "GET /doc HTTP/1.1" 404 178 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+2025-07-27T12:26:20.498Z - WARN - [logger.js:68] - 404 - Route not found: GET /favicon.ico
+2025-07-27T12:26:20.500Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:26:20 +0000] "GET /favicon.ico HTTP/1.1" 404 186 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+2025-07-27T12:26:24.705Z - WARN - [logger.js:68] - 404 - Route not found: GET /docs
+2025-07-27T12:26:24.707Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:26:24 +0000] "GET /docs HTTP/1.1" 404 179 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+2025-07-27T12:28:19.014Z - WARN - [logger.js:68] - 404 - Route not found: GET /docs
+2025-07-27T12:28:19.016Z - INFO - [logger.js:77] - ::1 - - [27/Jul/2025:12:28:19 +0000] "GET /docs HTTP/1.1" 404 179 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
